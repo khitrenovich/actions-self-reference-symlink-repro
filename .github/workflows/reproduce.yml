@@ -1,0 +1,15 @@
+name: Reproduce self-repository symlink failure
+
+on:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Use same-repository action
+        uses: $/.github/actions/noop

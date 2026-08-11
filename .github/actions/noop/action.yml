@@ -1,0 +1,9 @@
+name: No-op
+description: Minimal action used to reproduce self-repository download behavior
+
+runs:
+  using: composite
+  steps:
+    - name: Print success
+      shell: bash
+      run: echo "Self-repository action loaded successfully"
